@@ -32,9 +32,6 @@ function App() {
                   className="post-image"
                   loading="lazy"
                 />
-                <figcaption className="post-caption">
-                  📷 {post.imageCaption}
-                </figcaption>
               </figure>
 
               {/* Full Post Body */}
